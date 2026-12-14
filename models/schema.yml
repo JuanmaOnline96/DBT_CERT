@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: stg_transactions
+    description: Tabla de transacciones ethereum
+    columns:
+      - name: hash
+        description: > 
+          Clave unica de la Tabla
+          de transacciones
+        data_tests:
+          - unique
+          - not_null

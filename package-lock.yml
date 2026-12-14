@@ -1,0 +1,6 @@
+packages:
+  - package: dbt-labs/dbt_utils
+    version: 1.4.2
+  - package: dbt-labs/audit_helper
+    version: 0.14.0
+sha1_hash: 2546c90a054791b2431e3fe81cfd99352f52fe71
