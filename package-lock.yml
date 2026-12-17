@@ -3,4 +3,6 @@ packages:
     version: 1.4.2
   - package: dbt-labs/audit_helper
     version: 0.14.0
-sha1_hash: 2546c90a054791b2431e3fe81cfd99352f52fe71
+  - package: dbt-labs/codegen
+    version: 0.14.1
+sha1_hash: 83188c8854f5d62771fddeabbc0177023f56dcaf
