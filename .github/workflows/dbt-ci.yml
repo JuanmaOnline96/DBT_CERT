@@ -17,6 +17,8 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v3
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v4
@@ -43,7 +45,7 @@ jobs:
 
       - name: Create state manifest from main
         run: |
-          git checkout main
+          git checkout origin/main
           dbt deps
           dbt parse --target prod
           mkdir -p state

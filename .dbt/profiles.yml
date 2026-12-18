@@ -18,6 +18,6 @@ eth:
       schema: PROD_SCHEMA
       threads: 1
       type: snowflake
-      ser: JUANMIYAQUI@HOTMAIL.COM
+      user: JUANMIYAQUI@HOTMAIL.COM
       warehouse: COMPUTE_WH
   target: dev
