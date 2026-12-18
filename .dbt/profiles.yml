@@ -10,4 +10,14 @@ eth:
       type: snowflake
       user: JUANMIYAQUI@HOTMAIL.COM
       warehouse: COMPUTE_WH
+    prod:
+      account: TWKZYPI-UY14366
+      database: PROD
+      private_key_path: "{{ env_var('DBT_PRIVATE_KEY_PATH')}}"
+      role: ACCOUNTADMIN
+      schema: PROD_SCHEMA
+      threads: 1
+      type: snowflake
+      user: JUANMIYAQUI@HOTMAIL.COM
+      warehouse: COMPUTE_WH
   target: dev
