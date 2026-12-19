@@ -11,6 +11,12 @@ models:
         data_tests:
           - unique
           - not_null
+  
+  - name: stg_transaction_enriched
+    columns:
+      - name: value
+        data_tests:
+          - assert_value_amount_positive
 
   - name: stablecoin_activity_per_day
     latest_version: 2
